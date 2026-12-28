@@ -1,60 +1,40 @@
-# PayWall Mark (PWM) Token Specification & Distribution Architecture
+# PayWall Mark (PWM) Tokens: Network References and Incident Status
 
-This document contains the official smart contract tracking data, current distribution status, and the long-term cryptographic migration protocol for the PayWall Mark (PWM) ecosystem assets.
+**Status updated: December 28, 2026.** This document distinguishes the existing PWM tokens on BNB Smart Chain and Solana from the future native coins of PWM Protocol. Testnet coins are a separate, valueless testing asset.
 
-## 1. Smart Contract Reference
+## 1. Token contracts
 
-The preliminary tradeable utility assets for the PayWall Mark infrastructure are currently operational on the following networks:
+| Network | Token | Supply recorded before the incident | Reference |
+| --- | --- | ---: | --- |
+| BNB Smart Chain | BEP-20 PWM | 3,000,000,000 | [`0xa6e53d4aac521af9161fa2cc0737a84c45a08b74`](https://bscscan.com/address/0xa6e53d4aac521af9161fa2cc0737a84c45a08b74#readContract) |
+| Solana | SPL PWM | 2,100,000,000 | [`PWMGiLDpgah45dxNngTYPxZH3TYjWxxZXFmJjefbM4U`](https://solscan.io/token/PWMGiLDpgah45dxNngTYPxZH3TYjWxxZXFmJjefbM4U) |
 
-* **BNB Smart Chain (BEP-20 Token):** 
-  * Total Supply: **3,000,000,000 (3 Billion) PWM**
-  * Contract Address: `0xa6e53d4aac521af9161fa2cc0737a84c45a08b74`
-  * Block Explorer: [BscScan Read Contract](https://bscscan.com/address/0xa6e53d4aac521af9161fa2cc0737a84c45a08b74#readContract)
+The combined 5.1 billion figure describes the historical token deployments, **not** the supply of future native PWM coins. The Solana mint authority remains assigned to the deployer, so the historical Solana figure should not be read as an immutable on-chain cap. The BSC contract has no operational mint function.
 
-* **Solana Network (SPL Token):** 
-  * Total Supply: **2,100,000,000 (2.1 Billion) PWM**  
-  * Contract Address: `PWMGiLDpgah45dxNngTYPxZH3TYjWxxZXFmJjefbM4U`
-  * Block Explorer: [Solscan Explorer](https://solscan.io/token/PWMGiLDpgah45dxNngTYPxZH3TYjWxxZXFmJjefbM4U)
+## 2. SVCPool incident and the status of Solana PWM
 
----
+On December 28, 2026, SVCPool was suspended following unauthorized activity involving platform accounts and balances. Unauthorized withdrawals included PWM from the platform's Solana hot wallet. To limit the sale of the withdrawn tokens, project-controlled liquidity was removed from accessible Solana pools. This also materially affected trading conditions for other holders.
 
-## 2. Supply Allocation & Tokenomics Overview
+**Solana PWM is no longer an active or supported distribution and trading asset of the project.** The Solana mint and historical transactions still exist on-chain; this notice does not erase tokens in holders' wallets or invalidate their transaction history. The project will not restore the former SVCPool exchange or custodial services. If the portal resumes, its purpose will be interaction with valueless PWM Protocol testnet coins only.
 
-The total aggregate token emission deployed across the smart contracts is fixed at exactly **5,100,000,000 (5.1 Billion) tokens**. The allocation matrix accounts for the entire emission:
+Holders should **not move or trade Solana PWM** while the incident records and replacement procedure are being reconciled. Keep access to the wallet that held the tokens and preserve transaction history. Solana holdings and their provenance remain important evidence for future claiming. Acquiring tokens after the incident does not by itself establish eligibility for replacement or claiming.
 
-* **Ecosystem, Platform & Founder Reserve (66.08%):** 3,370,000,000 (3.37 Billion) tokens are held by the project founder and the platform treasury. These assets are excluded from active market circulation and are explicitly reserved for future core infrastructure backing, developer grants, and strategic liquidity support.
-* **Ecosystem Users & Developer Allocation (33.92%):** 1,730,000,000 (1.73 Billion) tokens are fully assigned to the core system participants (developers and early stakeholders rewarded through historical Novacoin staking metrics).
+## 3. BSC replacement for eligible Solana holdings
 
-### Mint Authority & Structural Issuance Policy
+The project will provide **1 BSC PWM for each 1 eligible Solana PWM** held at the pre-incident cutoff and traceable to a legitimate withdrawal from SVCPool. The replacement will use PWM on BNB Smart Chain, not a new Solana token. Verification must distinguish those holdings from tokens obtained through the compromise or subsequent transfers.
 
-Technically, the minting authority for the Solana network deployment remains assigned to the deployer address, while the BNB Smart Chain contract contains no operational mint functions. From an ecosystem perspective, there is zero operational or economic necessity for any additional token emission beyond the fixed aggregate supply of 5.1 Billion. The mint authority on Solana is preserved strictly as a legacy technical artifact of the initial multi-chain deployment phase. The project operates under a fixed-ledger policy where the current token supply serves strictly as a static accounting mechanism for historical stakeholders, with no mechanisms or intentions to generate market demand or alter the circulation metrics prior to the planned mainnet migration.
+The eligibility cutoff, evidence requirements, claim mechanism, and schedule will be published after reconciliation and implementation. No registration is open yet; holders should not connect wallets, transfer tokens, or make payments in response to purported replacement offers. This BSC replacement is separate from any later claim of native PWM mainnet coins.
 
----
+## 4. Historical distribution figures
 
-## 3. Current Distribution & Custody State
+The figures previously published here for centralized SVCPool balances and on-chain withdrawals were based on an **October 21, 2026 snapshot**. They are not current balances and cannot be used to calculate entitlements after the incident. A reconciled accounting of legitimate withdrawals and outstanding platform obligations is still required. Historical contract supply also must not be confused with the amount held by users, the amount circulating on DEXs, or the amount eligible for replacement.
 
-As of the current transitional phase, the 1.73 Billion distributed tokens are managed under a hybrid custody model:
+Unallocated tokens and tokens reserved for future testing or developer programs are distinct from tokens already assigned to users. No updated allocation totals are asserted in this document until the records have been reconciled.
 
-* **Centralized Platform Balances (33.59% of Total Supply):** Exactly **1,713,000,000 tokens** remain held securely within the inner platform's centralized database tracking. Users retain these assets on-platform as they progressively evaluate on-chain environments before triggering a physical withdrawal.
-* **Active On-Chain Circulating Supply (0.33% of Total Supply):** **17,000,000 tokens** have been voluntarily withdrawn on-chain by participants into decentralized Web3 wallets and are actively deployed across liquidity pools (such as the Raydium CLMM framework on Solana).
+## 5. Native PWM Protocol and future claiming
 
-There are no force-withdrawal scripts active on the platform; users manage their transition manually based on native mainnet readiness parameters.
+PWM Protocol's planned native cryptocurrency is separate from BEP-20 PWM, SPL PWM, and testnet coins. Mainnet is not live. The previously announced plan calls for five native coin claiming phases, with up to 4.2 billion coins per phase, followed by conversion of eligible outstanding token claims into the remaining unclaimed native coins. The former description of both chain tokens as freely interchangeable, actively traded migration instruments no longer reflects the Solana incident.
 
-### Ecosystem Incentives: Testing and Bug Bounty Framework
+The project will publish specific rules for how verified historical Solana holdings and their BSC replacements are counted in native coin claiming, including prevention of double counting. The previous long-term horizon of **no earlier than 2032** for conversion after the full claiming cycle is a planning estimate, not an available conversion service or a promise of market value.
 
-To support the ongoing verification of the core Rust-based node stack (`pwmd`, `pwm-core`), a dedicated allocation from the platform's reserve—including assets accumulated via episodic founder buybacks—may be dynamically deployed for ecosystem security. These tokens are explicitly designated for distribution to external software testers, protocol developers, and participants in future bug bounty programs. This framework ensures that any marginal token circulation changes are directly tied to verifiable technical contributions, stress-testing milestones, and cryptographic audits of the anti-spam infrastructure leading up to the mainnet deployment.
-
----
-
-## 4. Mainnet Migration Framework & 2032 Horizon
-
-The multi-chain tokens on Solana and BNB Smart Chain are temporary utility accounting tools. They function as a ledger of entitlement for the future native standalone cryptocurrency of the PayWall Mark protocol.
-
-### Migration Rules:
-1. **The Native 5-Phase Claiming Structure:** The mainnet deployment allocates a dedicated segment of native coins via an IPv4 address capping mechanism (up to 4.2 Billion native coins per phase). 
-2. **Episodic Buybacks:** The project founder conducts intermittent open-market buybacks of the multi-chain tokens during the interim operational phases.
-3. **The Unclaimed Swap Pool:** Multi-chain tokens that remain outstanding in the market after the completion of the 5 full mainnet claim cycles will be eligible for conversion into the remaining unclaimed mainnet coins.
-4. **Timeline Execution:** Due to the technical duration of the anti-spam network rollout and the multi-phase claiming mechanism, the proportional conversion window is structurally calculated to execute **no earlier than 2032**. This extended timeline allows long-term participants to maximize utility by provisioning liquidity across DEX venues while the protocol matures.
-
-
-*Note: Distribution values are valid as per the snapshot taken on October 21, 2026.*
+Updates to the incident procedure and claiming rules will be published through the project's official channels and reflected in this document.
